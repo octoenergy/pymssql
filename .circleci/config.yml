@@ -3,7 +3,8 @@ jobs:
     build:
         machine: true
         steps:
-            - checkout
+            - checkout:
+                method: full
             - run:
                 name: Start containers
                 command: |
